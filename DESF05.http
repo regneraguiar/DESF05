@@ -1,0 +1,6 @@
+@DESF05_HostAddress = http://localhost:5062
+
+GET {{DESF05_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
